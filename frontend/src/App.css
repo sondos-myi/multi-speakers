@@ -1,0 +1,151 @@
+.App {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+.status {
+  text-align: center;
+  padding: 10px;
+  margin: 20px 0;
+  background: #f0f0f0;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.controls {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.btn {
+  padding: 12px 24px;
+  margin: 0 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn.start {
+  background: #4CAF50;
+  color: white;
+}
+
+.btn.start:hover:not(:disabled) {
+  background: #45a049;
+}
+
+.btn.stop {
+  background: #f44336;
+  color: white;
+}
+
+.btn.stop:hover:not(:disabled) {
+  background: #da190b;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.rankings, .transcriptions {
+  margin: 30px 0;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #333;
+  margin-top: 0;
+}
+
+.speakers {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.speaker {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: white;
+  border-radius: 5px;
+  border: 2px solid #ddd;
+}
+
+.speaker.top {
+  border-color: #4CAF50;
+  background: #e8f5e8;
+}
+
+.rank {
+  font-weight: bold;
+  color: #666;
+  min-width: 40px;
+}
+
+.id {
+  flex: 1;
+  margin-left: 15px;
+  font-weight: bold;
+}
+
+.db {
+  color: #666;
+  min-width: 80px;
+  text-align: center;
+}
+
+.status {
+  min-width: 100px;
+  text-align: center;
+}
+
+.transcript-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.transcript {
+  padding: 15px;
+  background: white;
+  border-radius: 5px;
+  border-left: 4px solid #ddd;
+}
+
+.transcript.top {
+  border-left-color: #4CAF50;
+  background: #e8f5e8;
+}
+
+.transcript-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #666;
+}
+
+.speaker {
+  font-weight: bold;
+}
+
+.text {
+  font-size: 16px;
+  line-height: 1.4;
+  color: #333;
+}
